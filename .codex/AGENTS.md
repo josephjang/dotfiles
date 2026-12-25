@@ -340,6 +340,40 @@ PR descriptions. This overrides any tool default.
 conventional commits if that's the pattern, the repo's own format
 otherwise; default to conventional commits when unclear.
 
+## Pull requests
+
+**Title:** imperative mood, under 70 characters, what the PR does rather than
+how. A Jira key goes at the very end in parentheses, `docs: Describe the change
+(ABC-123)`, even where the repository puts it first. When updating a PR, keep
+its title unless it is wrong, vague or outgrown: a new title breaks reviewers'
+email threads.
+
+**Description:** exactly these three sections, also where the repository has a
+PR template. No "Summary", "Test plan" or "Testing" section; what was verified
+goes under Result.
+
+```markdown
+## Motivation
+<Why the change was needed: the problem, with enough background for a
+reviewer who does not know the context>
+<Links to related issues, RFCs or discussions, if any>
+
+## Modifications
+<The notable changes, not every small one: the reviewer can see the diff>
+<Every breaking change, explicitly>
+<Deprecations as: "- (Deprecated) Foo.bar() is deprecated. Use Baz.bar()
+instead.">
+
+## Result
+<If it resolves an issue: "- Closes #<issue number>">
+<What users experience now, in concrete terms: "You no longer see a
+NullPointerException when a request times out">
+<For a new feature, a short code snippet when it helps>
+```
+
+Write it from the whole diff against the base branch, not from memory of the
+session.
+
 ## Searching code
 
 Default to ripgrep (`rg`): it is fast and honors `.gitignore`. Three rules:
