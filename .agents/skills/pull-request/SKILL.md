@@ -9,10 +9,10 @@ description: The user's format for a pull request title and description. Use bef
 template, a contribution guide, its agent instructions), follow it for the
 title and the description. The format below fills in what it leaves open.
 
-**Title:** imperative mood, under 70 characters, what the PR does rather than
-how. A Jira key goes at the very end in parentheses, `docs: Describe the change
-(ABC-123)`. When updating a PR, keep its title unless it is wrong, vague or
-outgrown: a new title breaks reviewers' email threads.
+**Title:** imperative mood, what the PR does rather than how. A Jira key goes at
+the very end in parentheses, `docs: Describe the change (ABC-123)`. When
+updating a PR, keep its title unless it is wrong, vague or outgrown: a new
+title breaks reviewers' email threads.
 
 **Description:** exactly these three sections. No "Summary", "Test plan" or
 "Testing" section; what was verified goes under Result.
