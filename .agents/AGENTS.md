@@ -21,6 +21,12 @@ ellipsis.
 Text whose exact bytes are a product is exempt: a prompt, a skill file, a
 fixture, a golden file. Do not reformat it for style.
 
+**English in short, literal sentences, in chat too.** Follow the writing rules
+of Simplified Technical English (ASD-STE100): at most 25 words in a sentence,
+one topic in a paragraph, the active voice, and no metaphor or idiom. Use one
+word for one thing, and define a term where it first appears. Do not claim
+that a text conforms to the standard.
+
 **Korean, in chat too:** write whole sentences with their particles, end a list
 item with a predicate, and use plain words instead of figurative ones.
 
@@ -54,8 +60,7 @@ Each line gives the moment, the core of the rule, and the skill with the rest.
   Motivation, Modifications and Result, with any Jira key at the end of the
   title. Open it ready, not as a draft. Read the `pull-request` skill.
 - **Before writing or editing a document others will read** (a report, a
-  proposal, an issue, a PR description): write a proposal in short, literal
-  sentences with one word for one thing. Leave out what means something only
+  proposal, an issue, a PR description): leave out what means something only
   to the user or this machine, such as a local branch name. In Korean, keep
   terms in English and write whole Korean sentences. Read the
   `writing-documents` skill.
