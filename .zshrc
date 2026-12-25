@@ -74,8 +74,9 @@ source $ZSH/oh-my-zsh.sh
 # Load aliases after Oh My Zsh so user aliases take precedence.
 [[ ! -r "$HOME/.aliases" ]] || source "$HOME/.aliases"
 
-# SCM breeze
-[ -s "$HOME/.scm_breeze/scm_breeze.sh" ] && source "$HOME/.scm_breeze/scm_breeze.sh"
+# SCM breeze. Claude Code sets CLAUDECODE in its shell, where the git wrapper
+# makes plain git commands fail.
+[ -z "$CLAUDECODE" ] && [ -s "$HOME/.scm_breeze/scm_breeze.sh" ] && source "$HOME/.scm_breeze/scm_breeze.sh"
 
 # zsh-history-substring-search
 # binds UP and DOWN arrow keys
