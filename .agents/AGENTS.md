@@ -53,3 +53,5 @@ Each line gives the moment, the core of the rule, and the skill with the rest.
   to the user or this machine, such as a local branch name. In Korean, keep
   terms in English and write whole Korean sentences. Read the
   `writing-documents` skill.
+- **When `gh` reports an invalid token or HTTP 401:** do not ask the user to
+  log in again yet. Read the `gh-keyring` skill if this machine has one.
