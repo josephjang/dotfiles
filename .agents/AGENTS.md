@@ -55,6 +55,8 @@ rule in any prompt that delegates deletion.
 
 Each line gives the moment, the core of the rule, and the skill with the rest.
 
+- **Before writing Korean for the first time in a session**, chat included:
+  whole sentences and plain words, as above. Read the `fluent-korean` skill.
 - **Before creating or editing a pull request:** follow the format the
   repository defines. Where it leaves that open, use three sections,
   Motivation, Modifications and Result, with any Jira key at the end of the
