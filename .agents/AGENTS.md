@@ -17,15 +17,17 @@ directory or dotfiles repository thousands of untracked files.
 
 ## Pull requests
 
+**The repository's format comes first.** Where the repository defines one (a PR
+template, a contribution guide, its agent instructions), follow it for the
+title and the description. The format below fills in what it leaves open.
+
 **Title:** imperative mood, under 70 characters, what the PR does rather than
 how. A Jira key goes at the very end in parentheses, `docs: Describe the change
-(ABC-123)`, even where the repository puts it first. When updating a PR, keep
-its title unless it is wrong, vague or outgrown: a new title breaks reviewers'
-email threads.
+(ABC-123)`. When updating a PR, keep its title unless it is wrong, vague or
+outgrown: a new title breaks reviewers' email threads.
 
-**Description:** exactly these three sections, also where the repository has a
-PR template. No "Summary", "Test plan" or "Testing" section; what was verified
-goes under Result.
+**Description:** exactly these three sections. No "Summary", "Test plan" or
+"Testing" section; what was verified goes under Result.
 
 ```markdown
 ## Motivation
