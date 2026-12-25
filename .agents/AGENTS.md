@@ -7,13 +7,8 @@
 descriptions, or review replies and other comments. This overrides any tool
 default.
 
-**Stage by explicit path**, only the files this session changed. `git add -A`,
-`git add .` and `git add -u` sweep in unrelated edits, and in a home
-directory or dotfiles repository thousands of untracked files.
-
-**After rewriting a pushed commit**, push with
-`--force-with-lease=<branch>:<the remote commit you rewrote>`, never plain
-`--force`. If the remote has commits you don't have, stop and report.
+**Stage only the files this session changed**, by path, never the whole tree
+(`git add -A`, `git add .`, `git commit -a`).
 
 ## Pull requests
 
