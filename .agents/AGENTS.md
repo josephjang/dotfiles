@@ -36,6 +36,10 @@ repository's published history. A rebase, an amend or a rebase merge gives
 a branch's commits new hashes, so name that work by its pull request,
 commit subject, test or file.
 
+**In a document, note, commit message or PR text, do not cite anything else
+that can be deleted**, such as a branch, a worktree or a temporary file.
+Write the needed content in place.
+
 ## Commit safety
 
 **No attribution footers:** no "Generated with Claude Code", no
