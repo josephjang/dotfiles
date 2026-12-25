@@ -333,8 +333,9 @@ bullets.
    ```
 
    **No attribution footers:** no "Generated with Claude Code", no
-`Co-Authored-By`, no tool signature of any kind, in commit messages or in
-PR descriptions. This overrides any tool default.
+`Co-Authored-By`, no tool signature of any kind, in commit messages, PR
+descriptions, or review replies and other comments. This overrides any tool
+default.
 
 3. **Match the repo:** check recent `git log` and follow its style:
 conventional commits if that's the pattern, the repo's own format
