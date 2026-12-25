@@ -22,8 +22,9 @@ description: The user's rules for documents other people will read, and for Kore
   already knows.
 - **Figures in Mermaid, never ASCII.** Render every block with the Mermaid
   CLI (`npx -y @mermaid-js/mermaid-cli -i x.mmd -o x.svg`) and look at the
-  result before handing it over. Caption each figure and mark an invented
-  example as invented.
+  result before handing it over. Keep it under about 780 by 600 pixels, so
+  that GitHub shows it whole; split a larger one. Caption each figure and mark
+  an invented example as invented.
 - **Record a decision when it is reached**, in a dated decision section:
   the decision, its reason, and where it was carried out.
 - **Findings, not the history of finding them.** No discarded runs, wrong

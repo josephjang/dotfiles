@@ -1,6 +1,6 @@
 ---
 name: pull-request
-description: The user's format for a pull request title and description. Use before creating a pull request or editing its title or description, in any repository.
+description: The user's format for a pull request title and description, and when a pull request is a draft. Use before creating a pull request or editing its title or description, in any repository.
 ---
 
 # Pull requests
@@ -8,6 +8,10 @@ description: The user's format for a pull request title and description. Use bef
 **The repository's format comes first.** Where the repository defines one (a PR
 template, a contribution guide, its agent instructions), follow it for the
 title and the description. The format below fills in what it leaves open.
+
+**Open it ready, not as a draft**, unless the user asks for a draft. Say in the
+description what is still pending. When the work that a draft waits for is done,
+mark it ready in the same step.
 
 **Title:** imperative mood, what the PR does rather than how. A Jira key goes at
 the very end in parentheses, `docs: Describe the change (ABC-123)`. When

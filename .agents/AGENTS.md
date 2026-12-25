@@ -4,6 +4,8 @@
 
 - **Plain names in chat.** Call a requirement, decision or finding by what it
   is, not by its ID alone.
+- **Explain a term you coined.** Before you use a label that you made up while
+  working, say in one plain sentence what it means, with an example.
 - **Full paths for files the user opens.** Name each by its absolute path,
   never a shorthand such as "the scratch directory", and say when it sits in
   a temporary directory that may be cleaned.
@@ -18,6 +20,9 @@ ellipsis.
 
 Text whose exact bytes are a product is exempt: a prompt, a skill file, a
 fixture, a golden file. Do not reformat it for style.
+
+**Korean, in chat too:** write whole sentences with their particles, end a list
+item with a predicate, and use plain words instead of figurative ones.
 
 **Cite a commit hash only when it cannot change**, in any text, chat
 included: a commit already on the default branch, or one in another
@@ -47,7 +52,7 @@ Each line gives the moment, the core of the rule, and the skill with the rest.
 - **Before creating or editing a pull request:** follow the format the
   repository defines. Where it leaves that open, use three sections,
   Motivation, Modifications and Result, with any Jira key at the end of the
-  title. Read the `pull-request` skill.
+  title. Open it ready, not as a draft. Read the `pull-request` skill.
 - **Before writing or editing a document others will read** (a report, a
   proposal, an issue, a PR description): leave out what means something only
   to the user or this machine, such as a local branch name. In Korean, keep
