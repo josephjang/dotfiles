@@ -19,7 +19,7 @@ EXCLUDE_FILES=(
     "README.md"
     ".gitmodules"
     # Anchored to the repository root: this repository's own guidelines,
-    # not .codex/AGENTS.md, which is meant for the home directory.
+    # not .agents/AGENTS.md, which is meant for the home directory.
     "/AGENTS.md"
     # Reference material that no agent loads.
     "/agent-rules/"

@@ -14,7 +14,7 @@ C_BLUE='\033[0;34m'
 # This is for excluding the contents of the main .git directory.
 EXCLUDE_PATHS=(
     "./.git/*"
-    # This repository's own guidelines; .codex/AGENTS.md is still compared.
+    # This repository's own guidelines; .agents/AGENTS.md is still compared.
     "./AGENTS.md"
     # Reference material that no agent loads.
     "./agent-rules/*"
