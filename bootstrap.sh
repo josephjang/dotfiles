@@ -21,6 +21,8 @@ EXCLUDE_FILES=(
     # Anchored to the repository root: this repository's own guidelines,
     # not .codex/AGENTS.md, which is meant for the home directory.
     "/AGENTS.md"
+    # Reference material that no agent loads.
+    "/agent-rules/"
 )
 
 # --- Function Definitions ---

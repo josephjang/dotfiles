@@ -16,6 +16,8 @@ EXCLUDE_PATHS=(
     "./.git/*"
     # This repository's own guidelines; .codex/AGENTS.md is still compared.
     "./AGENTS.md"
+    # Reference material that no agent loads.
+    "./agent-rules/*"
 )
 
 # List of file NAMES to exclude (matches the basename anywhere in the tree)
