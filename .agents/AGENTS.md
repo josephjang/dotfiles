@@ -2,10 +2,8 @@
 
 ## Chat
 
-- **Plain names in chat.** The user reads the chat without the documents
-  open, so call a requirement, decision or finding by what it is ("the rule
-  that reruns an interrupted check"), not by its ID ("R3"). An ID may follow
-  in parentheses; no sentence depends on it.
+- **Plain names in chat.** Call a requirement, decision or finding by what it
+  is, not by its ID alone.
 - **Full paths for files the user opens.** Name each by its absolute path,
   never a shorthand such as "the scratch directory", and say when it sits in
   a temporary directory that may be cleaned.
@@ -39,12 +37,8 @@ default.
 
 ## Deleting files
 
-Never delete through a path built from a variable that may be empty or
-unset: `rm -rf "$DIR/"` with an empty `DIR` deletes the root. Use a literal
-absolute path, or guard the variable (`${DIR:?}`) and check that the path
-lies inside the directory you mean; prefer `git worktree remove` or
-`git clean` on a named path. When you delegate work that may delete files,
-put this rule in the delegated prompt.
+Never delete through a path built from a variable that may be empty. Put this
+rule in any prompt that delegates deletion.
 
 ## Skills to read first
 
@@ -56,5 +50,6 @@ Each line gives the moment, the core of the rule, and the skill with the rest.
   title. Read the `pull-request` skill.
 - **Before writing or editing a document others will read** (a report, a
   proposal, an issue, a PR description): leave out what means something only
-  to the user or this machine. In Korean, keep terms in English and write
-  whole Korean sentences. Read the `writing-documents` skill.
+  to the user or this machine, such as a local branch name. In Korean, keep
+  terms in English and write whole Korean sentences. Read the
+  `writing-documents` skill.

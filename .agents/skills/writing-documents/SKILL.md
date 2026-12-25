@@ -5,12 +5,10 @@ description: The user's rules for documents other people will read, and for Kore
 
 # Documents for other readers
 
-- **Only what a third party needs.** A document others will read (a
-  report, a PR description, an issue, a shared doc) leaves out context
-  that is true but means something only to you or your machine: local
-  paths, user names, local branch and worktree names, private notes, what
-  else was running. When a local condition matters to the method, state it
-  generically ("another program used 2 cores during these runs").
+- **Only what a third party needs.** Leave out what means something only to
+  the user or this machine, above all local branch and worktree names. When a
+  local condition matters to the method, state it generically ("another
+  program used 2 cores during these runs").
 - **A document about a repository lives in the repository**, where and
   in the form the repository already keeps its kind (an existing reports
   folder, its section layout), and in the repository's language for
@@ -28,10 +26,9 @@ description: The user's rules for documents other people will read, and for Kore
   example as invented.
 - **Record a decision when it is reached**, in a dated decision section:
   the decision, its reason, and where it was carried out.
-- **Findings, not the history of finding them.** State what is true for
-  the reader: no round labels, no account of how the setup changed, no
-  corrections made along the way. Name runs and cases by what they are, and
-  put the evidence locators in a table at the end.
+- **Findings, not the history of finding them.** No discarded runs, wrong
+  first guesses or corrections made along the way. Name runs and cases by
+  what they are, and put the evidence locators in a table at the end.
 
 ## Korean documents
 
