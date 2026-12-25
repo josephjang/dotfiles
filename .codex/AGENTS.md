@@ -340,6 +340,14 @@ PR descriptions. This overrides any tool default.
 conventional commits if that's the pattern, the repo's own format
 otherwise; default to conventional commits when unclear.
 
+**Stage by explicit path**, only the files this session changed. `git add -A`,
+`git add .` and `git add -u` sweep in unrelated edits, and in a home
+directory or dotfiles repository thousands of untracked files.
+
+**After rewriting a pushed commit**, push with
+`--force-with-lease=<branch>:<the remote commit you rewrote>`, never plain
+`--force`. If the remote has commits you don't have, stop and report.
+
 ## Pull requests
 
 **Title:** imperative mood, under 70 characters, what the PR does rather than
