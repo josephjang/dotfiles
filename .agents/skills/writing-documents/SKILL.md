@@ -20,6 +20,12 @@ description: The user's rules for documents other people will read, and for Kore
   explained in the sentence where it first appears, with where it lives in
   the code; no glossary section, and no explanation for a term the reader
   already knows.
+- **Proposals in short, literal sentences.** Write a proposal with the writing
+  rules of Simplified Technical English (ASD-STE100): at most 25 words in a
+  sentence, one topic in a paragraph, the active voice, and no metaphor or
+  idiom. Use one word for one thing in the whole document, and define a term
+  in one literal sentence where it first appears. Do not claim that the
+  document conforms to the standard.
 - **Figures in Mermaid, never ASCII.** Render every block with the Mermaid
   CLI (`npx -y @mermaid-js/mermaid-cli -i x.mmd -o x.svg`) and look at the
   result before handing it over. Keep it under about 780 by 600 pixels, so

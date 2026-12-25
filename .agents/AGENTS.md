@@ -54,7 +54,8 @@ Each line gives the moment, the core of the rule, and the skill with the rest.
   Motivation, Modifications and Result, with any Jira key at the end of the
   title. Open it ready, not as a draft. Read the `pull-request` skill.
 - **Before writing or editing a document others will read** (a report, a
-  proposal, an issue, a PR description): leave out what means something only
+  proposal, an issue, a PR description): write a proposal in short, literal
+  sentences with one word for one thing. Leave out what means something only
   to the user or this machine, such as a local branch name. In Korean, keep
   terms in English and write whole Korean sentences. Read the
   `writing-documents` skill.
