@@ -402,7 +402,7 @@ not gitignore-aware: it walks `.git/` and binaries too.
 
 ## Running commands
 
-The shell differs by machine: zsh on macOS, bash on Linux, PowerShell 7 on
+The shell differs by machine: zsh on macOS, zsh or bash on Linux, PowerShell 7 on
 Windows, where a Bash tool, when one is offered, is Git Bash. Check which
 one you are in before writing an exit-code or glob idiom; the idioms below
 are not interchangeable, and one command never mixes two shells' syntax.
@@ -427,7 +427,7 @@ as-is: `grep --include='*.ts' --include='*.tsx'`, `find . -name '*.tsx'`,
 some_command 2>&1 | tee build.log | tail -30; echo "EXIT: ${pipestatus[1]}"
 ```
 
-### bash (Linux, and Git Bash on Windows)
+### bash (some Linux machines, and Git Bash on Windows)
 
 * Use `${PIPESTATUS[0]}` (uppercase, 0-indexed) for the upstream command's
 exit code; zsh's `pipestatus` is unset here. An unmatched glob passes
