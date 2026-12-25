@@ -1,15 +1,5 @@
 # My rules
 
-## Chat
-
-- **Plain names in chat.** The user reads the chat without the documents
-  open, so call a requirement, decision or finding by what it is ("the rule
-  that reruns an interrupted check"), not by its ID ("R3"). An ID may follow
-  in parentheses; no sentence depends on it.
-- **Full paths for files the user opens.** Name each by its absolute path,
-  never a shorthand such as "the scratch directory", and say when it sits in
-  a temporary directory that may be cleaned.
-
 ## Measuring performance
 
 - **Name the baseline**: the commit, the machine (OS, cores, runtime
@@ -38,17 +28,6 @@ described under Comments.
 When the user decides to defer work and a GitHub issue is filed for it,
 cross-reference the issue in the code. Carry the link in a pull request that
 is open or due anyway; never open one for the link alone.
-
-## Reader-facing text
-
-Text people read (docs, comments, commit messages, PR descriptions, issues,
-reports) reads as a person typed it. Avoid characters nobody types by hand:
-the em dash, the middle dot and the ellipsis character. Use a comma, a
-colon, parentheses or a new sentence instead, and three periods for an
-ellipsis.
-
-Text whose exact bytes are a product is exempt: a prompt, a skill file, a
-fixture, a golden file. Do not reformat it for style.
 
 ## Documents for other readers
 
@@ -79,11 +58,6 @@ fixture, a golden file. Do not reformat it for style.
   the reader: no round labels, no account of how the setup changed, no
   corrections made along the way. Name runs and cases by what they are, and
   put the evidence locators in a table at the end.
-- **Cite a commit hash only when it cannot change**, in any text, chat
-  included: a commit already on the default branch, or one in another
-  repository's published history. A rebase, an amend or a rebase merge gives
-  a branch's commits new hashes, so name that work by its pull request,
-  commit subject, test or file.
 
 ### Korean documents
 
