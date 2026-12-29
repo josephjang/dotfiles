@@ -9,6 +9,8 @@
 - **Full paths for files the user opens.** Name each by its absolute path,
   never a shorthand such as "the scratch directory", and say when it sits in
   a temporary directory that may be cleaned.
+- **Links for pull requests and issues.** Write every mention as
+  `[<repository>#N](<full URL>)`, for the current repository too.
 
 ## Reader-facing text
 
